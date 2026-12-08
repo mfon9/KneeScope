@@ -35,5 +35,19 @@ Built the label pipeline that turns raw dataset label values into the contract's
 
 **Total:** 3 files changed, 284 lines added, 0 removed.
 
+## How to run
+Requires Python 3.12 (installed automatically by uv).
+
+    pip install uv
+    uv python install 3.12
+    uv sync --extra dev
+    uv run pytest tests/ml/test_labels.py -v
+
+Result: 17 tests passed.
+
+To build label files locally (output is never committed):
+
+    uv run python scripts/build_labels.py --help
+
 ## Notes
 PR #91 is open and has not been merged yet. Commits and diffs are visible under the PR's Commits and Files changed tabs.
